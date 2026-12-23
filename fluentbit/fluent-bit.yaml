@@ -30,11 +30,6 @@ pipeline:
   #     dummy: |
   #       {"log": "{\"time_iso8601\":\"2022-05-19T11:05:14+00:00\",\"request_id\":\"878d3011fbf2fa76aebc4fd40a3d1e89\",\"request_method\":\"GET\",\"uri\":\"/index.html\",\"query_string\":\"\",\"status\":\"200\",\"request_time\":\"0.000\",\"request_length\":\"73\",\"remote_addr\":\"172.17.0.1\",\"remote_user\":\"\",\"remote_port\":\"64588\",\"scheme\":\"http\",\"http_host\":\"localhost\",\"http_referrer\":\"\",\"http_user_agent\":\"curl/7.79.1\",\"bytes_sent\":\"868\",\"format\":\"KIBA_NGINX_1\"}"}
   #     tag: docker_logs
-  # outputs:
-  #   - name: es
-  #     match: "*"
-  #     host: elasticsearch
-  #     suppress_type_name: "On"
   filters:
     # Extract container ID from file path using Lua
     - name: lua
